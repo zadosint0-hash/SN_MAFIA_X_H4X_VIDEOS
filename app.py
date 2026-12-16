@@ -90,7 +90,7 @@ DEFAULT_SETTINGS = {
     "announcement": "", "announcement_color": "#ffffff",
     "announcement_bg": "linear-gradient(90deg, #00e5ff, #7c3aed)",
     # Payment
-    "upi_id": "shubhamk01885-1@okicici", "upi_name": "Shubham kumar",
+    "upi_id": "sunny8127@fam", "upi_name": "Shubham kumar",
     "payment_instructions": "Scan the QR or use UPI App, then submit the 12-digit UTR.",
     # Auth
     "admin_email": "kumarsateesh44932@gmail.com", "free_email": "shubhamnayahacker@gmail.com",
